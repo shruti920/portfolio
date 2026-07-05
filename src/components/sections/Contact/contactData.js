@@ -9,18 +9,18 @@ const contactData = {
   socials: [
     {
       title: "Email",
-      value: "your.email@gmail.com",
-      href: "mailto:your.email@gmail.com",
+      value: "24mm01029@iitbbs.ac.in",
+      href: "mailto:24mm01029@iitbbs.ac.in",
     },
     {
       title: "LinkedIn",
-      value: "linkedin.com/in/yourprofile",
-      href: "https://linkedin.com/in/yourprofile",
+      value: "linkedin.com/in/shrutigupta",
+      href: "https://www.linkedin.com/in/shrutigupta2005",
     },
     {
       title: "GitHub",
-      value: "github.com/yourusername",
-      href: "https://github.com/yourusername",
+      value: "github.com/shruti920",
+      href: "https://github.com/shruti920",
     },
     {
       title: "Resume",
