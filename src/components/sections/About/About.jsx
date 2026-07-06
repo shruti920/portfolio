@@ -15,6 +15,7 @@ export default function About() {
       id="about"
       className="py-32"
     >
+      <Reveal y={80} duration={1.2} delay={0.2}>
       <Container>
 
         <p className="mb-3 uppercase tracking-[0.4em] text-blue text-sm">
@@ -35,6 +36,7 @@ export default function About() {
         ))}
 
       </Container>
+      </Reveal>
     </section>
     </Reveal>
   );

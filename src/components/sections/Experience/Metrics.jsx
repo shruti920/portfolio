@@ -5,11 +5,6 @@ import { motion } from "framer-motion";
 
 const metrics = [
   {
-    value: 6,
-    suffix: "+",
-    label: "Institute Hostels",
-  },
-  {
     value: 3,
     suffix: "",
     label: "Production Projects",
@@ -30,7 +25,7 @@ export default function Metrics() {
   return (
     <section className="py-24">
 
-      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 justify-center">
 
         {metrics.map((metric, index) => (
 

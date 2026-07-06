@@ -1,6 +1,6 @@
 const contactData = {
   availability: [
-    "Full-Time Opportunities",
+    "Internship Opportunities",
     "Software Engineering Internships",
     "AI / ML Projects",
     "Open Source Collaboration",

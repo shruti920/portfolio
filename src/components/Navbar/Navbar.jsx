@@ -8,7 +8,8 @@ import Link from "next/link";
 const navItems = [
   { name: "About", href: "#about" },
   { name: "Projects", href: "#projects" },
-  { name: "Innovation Lab", href: "#innovation" },
+  { name: "Skills", href: "#skills" },
+  { name: "Experience", href: "#experience" },
   { name: "Contact", href: "#contact" },
 ];
 
@@ -42,9 +43,11 @@ export default function Navbar() {
 
         {/* Resume */}
         <div className="hidden lg:block">
-          <Button variant="outline">
-            Resume
-          </Button>
+          <Link href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+            <Button variant="outline">
+              Resume
+            </Button>
+          </Link>
         </div>
 
         {/* Mobile */}
