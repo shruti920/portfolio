@@ -25,7 +25,7 @@ const contactData = {
     {
       title: "Resume",
       value: "Download CV",
-      href: "/resume.pdf",
+      href: "/Resume.pdf",
     },
   ],
 };
