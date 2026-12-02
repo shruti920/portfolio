@@ -1,25 +1,29 @@
-"use client";
-import Navbar from "@/components/Navbar/Navbar";
-import Hero from "@/components/Hero/Hero";
-import About from "@/components/sections/About/About";
-import Projects from "@/components/sections/Projects/Projects";
-import Skills from "@/components/sections/Skills";
-import Experience from "@/components/sections/Experience/Experience";
-import Contact from "@/components/sections/Contact/Contact";
-import Footer from "@/components/Footer/Footer";
-import { useRef } from "react"
+import Header from "@/components/layout/Header";
+import Hero from "@/components/sections/Hero";
+import Manifesto from "@/components/sections/Manifesto";
+import Work from "@/components/sections/Work";
+import MoreWork from "@/components/sections/MoreWork";
+import Toolkit from "@/components/sections/Toolkit";
+import Journey from "@/components/sections/Journey";
+import Contact from "@/components/sections/Contact";
+import Marquee from "@/components/motion/Marquee";
+import WorldNav from "@/components/world/WorldNav";
 
 export default function Home() {
   return (
     <>
-      <Navbar />
-      <Hero />
-      <About />
-      <Projects />
-      <Skills />
-      <Experience />
-      <Contact />
-      <Footer />
+      <Header />
+      <main id="main">
+        <Hero />
+        <Manifesto />
+        <Marquee />
+        <Work />
+        <MoreWork />
+        <Toolkit />
+        <Journey />
+        <Contact />
+      </main>
+      <WorldNav />
     </>
   );
 }
