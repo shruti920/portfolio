@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Shruti Gupta — Developer Portfolio
 
-## Getting Started
+**A portfolio of AI, backend and full-stack engineering projects, alongside my work at IIT Bhubaneswar.**
 
-First, run the development server:
+[Visit the portfolio](https://portfolio-shrutigupta.vercel.app) · [GitHub profile](https://github.com/shruti920) · [LinkedIn](https://www.linkedin.com/in/shrutigupta2005)
+
+![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-475569?style=flat-square&logo=threedotjs&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=gsap&logoColor=black)
+
+## About
+
+The site brings together selected projects, technical skills, leadership experience and a professional timeline. It is built with Next.js and React, with GSAP, Framer Motion and Three.js available for interactive presentation.
+
+## Structure
+
+| Path | Purpose |
+| --- | --- |
+| [src/app](src/app) | App Router pages and layout |
+| [src/app/projects](src/app/projects) | Individual project pages |
+| [src/components](src/components) | Reusable interface components |
+| [src/data/site.js](src/data/site.js) | Site metadata and links |
+| [src/data/projects.js](src/data/projects.js) | Project content |
+| [src/data/journey.js](src/data/journey.js) | Professional journey |
+| [src/data/toolkit.js](src/data/toolkit.js) | Technical skills |
+| [public](public) | Static assets |
+
+Keeping content separate from UI components makes the portfolio easier to update as projects evolve.
+
+## Local development
 
 ```bash
+git clone https://github.com/shruti920/portfolio.git
+cd portfolio
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```bash
+npm run lint
+npm run build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The project includes an EmailJS dependency; configure any contact-form integration separately for your own deployment, without committing credentials.
 
-## Learn More
+## Selected engineering work
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+See [Sieve](https://github.com/shruti920/sieve), [Finova](https://github.com/shruti920/Finova) and the [Hostel Grievance Portal](https://github.com/shruti920/Hostel-Grievance) for the underlying public project repositories.
